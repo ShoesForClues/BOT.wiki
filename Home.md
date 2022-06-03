@@ -13,7 +13,7 @@ Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to 
 ## Blocks
 The entire source code is a tree structure made of blocks and like Python you use indentations for nesting. (Strictly tabs, no spaces!)
 
-Blocks can hold arbitrary values as either numbers or string literals. But some blocks only allow specific values depending on their purpose.
+Every line defines a block. Blocks can hold arbitrary values as either numbers or string literals. But some blocks only allow specific values depending on their purpose.
 
 Example:
 ```
