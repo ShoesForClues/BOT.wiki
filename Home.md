@@ -24,27 +24,6 @@ SET
 In this example the variable "Foo" is being assigned the number 420. Simple, right?
 
 The block VAR is assigned the string value "Foo" but like mentioned before you can also use numbers instead of strings. Meaning ``VAR "Foo"`` is the same as doing ``VAR 70 111 111``, where 70, 111, 111 are the ASCII values for "Foo".
-
-There are currently 19 types of blocks:
-- [NULL]() (Unused)
-- [NUM]()
-- [ARR]()
-- [FUN]()
-- [GBL]()
-- [VAR]()
-- [ARG]()
-- [SUB]()
-- [SET]()
-- [RES]()
-- [LEN]()
-- [TYPE]()
-- [CALL]()
-- [RET]()
-- [LOOP]()
-- [BRK]()
-- [CMP]()
-- [ARIT]()
-- [INL]()
 ## Annotation
 Annotating is very straight forward. Just use the ``;`` prefix at the end of line.
 ```
@@ -53,3 +32,5 @@ SET
 	NUM 69
 ```
 Keep in mind there are a few limitations: You cannot put a comment on empty lines and you cannot have quotes in a comment.
+# Tutorials
+Now that you understand how BOT is structured, it's time to read the [tutorials]().
