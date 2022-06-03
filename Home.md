@@ -23,9 +23,11 @@ SET
 ```
 In this example the variable "Foo" is being assigned the number 420. Simple, right?
 
-The block VAR is tagged as "Foo" but like mentioned before you can also use numbers instead of strings. Meaning ``VAR "Foo"`` is the same as doing ``VAR 70 111 111``, where 70, 111, 111 are the ASCII values for "Foo".
+The block VAR is tagged as "Foo" but like mentioned before you can also use numbers instead of strings.
+
+``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where 70, 111, 111 are the ASCII values for "Foo".
 ## Annotation
-Annotating is very straight forward. Just use the prefix ``;`` at the end of line.
+Annotating is very straight forward. Just use the prefix ``;`` at the end of the line.
 ```
 SET
 	VAR "Bar" ;This is a comment
