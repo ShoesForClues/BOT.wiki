@@ -8,7 +8,7 @@
 ```
 If you see ``Hello World!`` printed, congratulations! You successfully compiled and ran BOT on your computer!
 
-Click [here]() to learn more about command line options.
+Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to learn more about command line options.
 # Code Structure
 ## Blocks
 The entire source code is a tree structure made of blocks and like Python you use indentations for nesting. (Strictly tabs, no spaces!)
@@ -53,5 +53,3 @@ SET
 	NUM 69
 ```
 Keep in mind there are a few limitations: You cannot put a comment on empty lines and you cannot have quotes in a comment.
-
----
