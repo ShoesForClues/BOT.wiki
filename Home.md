@@ -1,10 +1,18 @@
 # Setup
-1. First make sure you have Lua 5.1 or above installed on your PC. I would recommend installing [LuaJIT](https://luajit.org/install.html) if possible.
+1. First make sure you have Lua 5.1+ or Node.js installed on your PC.
 2. Next grab the latest copy of BOT from [releases](https://github.com/ShoesForClues/BOT/releases). Extract the folder to your desired location.
 3. If all goes well, open a terminal to the folder you extracted and run the following commands:
+
+Using Lua:
 ```
-lua bin/bc.lua -i src/include/system.bot -i examples/hello.bot -c hello.lua
+lua bin/bc-lua.lua -i src/target/lua/include/system.bot -i examples/hello.bot -c hello.lua
 lua hello.lua
+```
+
+Using Node:
+```
+node bin/bc-js.js -i src/target/js/include/system.bot -i examples/hello.bot -c hello.js
+node hello.js
 ```
 If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran BOT on your computer!
 
