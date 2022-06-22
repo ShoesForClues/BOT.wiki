@@ -1,6 +1,6 @@
 # Setup
 1. First make sure you have Lua 5.1+ or Node.js installed on your PC.
-2. Next grab the latest copy of BOT from [releases](https://github.com/ShoesForClues/BOT/releases). Extract the folder to your desired location.
+2. Next grab the latest copy of BOT and extract the folder to your desired location.
 3. If all goes well, open a terminal to the folder you extracted and run the following commands:
 
 Using Lua:
