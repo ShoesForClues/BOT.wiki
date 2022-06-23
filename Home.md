@@ -1,7 +1,7 @@
 # Setup
-1. First make sure you have Lua 5.1+ or Node.js installed on your PC.
-2. Next grab the latest copy of BOT and extract the folder to your desired location.
-3. If all goes well, open a terminal to the folder you extracted and run the following commands:
+1. Make sure you have Lua 5.1+ or Node.js installed on your PC.
+2. Grab the latest copy of BOT and extract the folder to your desired location.
+3. Open a terminal to the folder you extracted and run the following commands:
 
 Using Lua:
 ```
@@ -14,7 +14,7 @@ Using Node:
 node bin/bc-js.js -i src/target/js/include/system.bot -i examples/hello.bot -c hello.js
 node hello.js
 ```
-If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran BOT on your computer!
+If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran BOT on your computer.
 
 Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to learn more about command line options.
 # Code Structure
@@ -35,12 +35,12 @@ The block VAR is tagged as "Foo" but like mentioned before you can also use numb
 
 ``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where 70, 111, 111 are the ASCII values for "Foo".
 ## Annotation
-Annotating is very straight forward. Just use the prefix ``;`` at the end of the line.
+You can add a comment at the end of a block.
 ```
 SET
 	VAR "Bar" ;This is a comment
 	NUM 69
 ```
-Keep in mind there are a few limitations: You cannot put a comment on empty lines and you cannot have quotes in a comment.
+Keep in mind you can only have comments on a valid block and not on empty lines.
 # Tutorials
 Now that you understand how BOT is structured, it's time to read the [tutorials]().
