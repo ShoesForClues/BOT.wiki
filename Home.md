@@ -31,7 +31,7 @@ SET
 ```
 In this example the variable "Foo" is being assigned the number 420. Simple, right?
 
-The block VAR is tagged as "Foo" but like mentioned before you can also use numbers instead of strings.
+The VAR block is tagged as "Foo" but as mentioned before you can also use numbers instead of strings.
 
 ``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where 70, 111, 111 are the ASCII values for "Foo".
 ## Annotation
