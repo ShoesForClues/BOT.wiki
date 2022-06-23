@@ -35,7 +35,7 @@ The block VAR is tagged as "Foo" but like mentioned before you can also use numb
 
 ``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where 70, 111, 111 are the ASCII values for "Foo".
 ## Annotation
-You can add a comment at the end of a block.
+You can annotate by adding comments at the end of a line.
 ```
 SET
 	VAR "Bar" ;This is a comment
