@@ -1,5 +1,5 @@
 # Setup
-1. Make sure you have Lua or Node.js installed on your PC.
+1. Make sure you have [Lua](https://www.lua.org/download.html) or [Node.js](https://nodejs.org/) installed on your PC.
 2. Grab the latest copy of BOT and extract the folder to your desired location.
 3. Open a terminal to the folder you extracted and run the following commands:
 
