@@ -5,13 +5,13 @@
 
 Using Lua:
 ```
-lua bin/bc-lua.lua -i src/target/lua/include/system.bot -i examples/hello.bot -c hello.lua
+lua bin/bc-lua.lua -i src/target/lua/include/headers.bot -i src/target/lua/include/system.bot -i examples/hello.bot -c hello.lua
 lua hello.lua
 ```
 
 Using Node:
 ```
-node bin/bc-js.js -i src/target/js/include/system.bot -i examples/hello.bot -c hello.js
+node bin/bc-js.js -i src/target/js/include/headers.bot -i src/target/js/include/system.bot -i examples/hello.bot -c hello.js
 node hello.js
 ```
 If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran BOT on your computer.
