@@ -14,7 +14,7 @@ Using Node:
 node bin/bc-js.js -i src/target/js/include/headers.bot -i src/target/js/include/system.bot -i examples/hello.bot -c hello.js
 node hello.js
 ```
-If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran BOT on your computer.
+If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran a BOT program on your computer.
 
 Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to learn more about command line options.
 # Code Structure
