@@ -23,7 +23,7 @@ The core idea is to represent code as a data structure. It is essentially an AST
 Every line defines a block and like Python you use indentations for nesting (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or string literals but some blocks only allow specific values depending on their purpose.
 
 Example:
-```
+```asm
 SET
 	VAR "Foo"
 	NUM 420
@@ -35,7 +35,7 @@ The VAR block is tagged as "Foo" but as mentioned before you can also use number
 ``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where 70, 111, 111 is the ASCII values for "Foo".
 ## Annotation
 You can annotate by adding comments at the end of a line.
-```
+```asm
 SET
 	VAR "Bar" ;This is a comment
 	NUM 69
