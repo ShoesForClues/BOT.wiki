@@ -12,5 +12,5 @@ This is equivalent of concatenating the two files together.
 # Compiling
 This is ultimately the last option which compiles the sources imported to the target language.
 ```
--i source.bot -c out.lua
+-i source.bot -c out.*
 ```
