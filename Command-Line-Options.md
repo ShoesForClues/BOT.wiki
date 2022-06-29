@@ -10,7 +10,7 @@ Once you have the sources imported, you can re-export them back into a single fi
 ```
 This is equivalent of concatenating the two files together.
 # Compiling
-This is ultimately the last option which compiles the sources you've imported to the target language.
+This is ultimately the last option which compiles the sources you imported to the target language.
 ```
 -i source.bot -c out.lua
 ```
