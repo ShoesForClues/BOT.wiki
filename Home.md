@@ -18,7 +18,7 @@ If you see ``Hello World!`` printed, congratulations! You have successfully comp
 
 Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to learn more about command line options.
 # Code Structure
-The core idea is to represent code as a data structure. It is essentially an homogeneous AST in plain text! This makes it incredibly easy for computers to read.
+The core idea is to represent code as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
 ## Blocks
 Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or string literals but some blocks only allow specific values depending on their purpose.
 
