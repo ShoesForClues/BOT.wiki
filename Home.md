@@ -32,7 +32,7 @@ In this example the variable "Foo" is being assigned the number 420. Simple, rig
 
 The VAR block is tagged as "Foo" but as mentioned before you can also use numbers instead of strings.
 
-``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where **70 111 111** is the ASCII values for "Foo".
+``VAR "Foo"`` is the same as doing: ``VAR 70 111 111`` where **70 111 111** are the ASCII values for "Foo".
 ## Annotation
 You can annotate by adding comments at the end of a line.
 ```asm
