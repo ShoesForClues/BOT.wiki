@@ -1,7 +1,7 @@
 # Code Structure
 The core idea of BOT is to represent code as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
 ## Blocks
-Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or string literals but some blocks only allow specific values depending on their purpose.
+Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
 Example:
 ```asm
