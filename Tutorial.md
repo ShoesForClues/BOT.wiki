@@ -87,7 +87,7 @@ SET
 	NUM 20 ;Replace 10 with 20
 ```
 ## Functions
-While functions are not first class they can be passed around as a value. And unlike other common languages, functions have no return values. While this may seem unorthodox it is because all arguments passed to a function are passed by reference. That means whatever value that is assigned to the argument is assigned back to the variables it references.
+While functions are not first class they can be passed around as a value. And unlike other common languages, functions have no return values. While this may seem unorthodox it is because all arguments passed to a function are passed by reference. That means whatever value that is assigned to the argument is also assigned back to the variables it references.
 
 To call a function simply use the ``CALL`` block.
 ```asm
