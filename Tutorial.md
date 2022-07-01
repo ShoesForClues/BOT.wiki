@@ -93,7 +93,7 @@ To call a function simply use the ``CALL`` block.
 ```asm
 CALL
 	GBL "SYSTEM.PRINT"
-	ARR "Hello World!" ;This creates a temporary variable where the string is stored
+	ARR "Hello World!" ;This creates a temporary variable where the array is stored
 ```
 # Variables
 There are 3 types of variables: ``GBL``, ``VAR`` and ``ARG``
