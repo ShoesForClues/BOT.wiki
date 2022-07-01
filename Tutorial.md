@@ -56,7 +56,7 @@ By default numbers are double precision. But this may vary depending on the lang
 Depending on its usage, you can have multiple values on a single number block like so:
 ```asm
 ARR
-	NUM 1 2 3 4 ;Fills the array with 4 values
+	NUM 1 2 3 4 ;Fills the array with 4 numbers
 ```
 ## Arrays
 Arrays are the most versatile data type. It can store mixed data types which also allows them to be used as structures.
@@ -66,15 +66,42 @@ ARR
 	ARR "Nice"
 	FUN ;Empty function
 ```
-To resize an array you use the ``RES`` block
+To resize an array use the ``RES`` block.
+```asm
+SET
+	VAR "Foo"
+	ARR ;Array size is currently 0
+RES
+	VAR "Foo"
+	NUM 256 ;Resize the array to 256 filled with 0's
+```
+To index an array simply nest another block inside the variable.
+```asm
+SET
+	VAR "Foo"
+	ARR
+		NUM 10
+SET
+	VAR "Foo"
+		NUM 0 ;Index 0
+	NUM 20 ;Replace 10 with 20
+```
+## Functions
+While functions are not first class they can be passed around as a value. And unlike other common languages, functions have no return values. While this may seem unorthodox it is because all arguments passed to a function are passed by reference. That means whatever value that is assigned to the argument is assigned back to the variables it references.
 
+To call a function simply use the ``CALL`` block.
+```asm
+CALL
+	GBL "SYSTEM.PRINT"
+	ARR "Hello World!" ;This creates a temporary variable where the string is stored
+```
 # Variables
 There are 3 types of variables: ``GBL``, ``VAR`` and ``ARG``
 - ``GBL`` are global variables that can be accessed anywhere.
 - ``VAR`` are local variables that can only be accessed within a function.
 - ``ARG`` are function arguments that are passed-by-reference from other variables.
 
-Variables in BOT are implicitly created with the default value of 0 the moment they are referenced. And unlike other common languages, functions have no return values. Instead you reassign the values back to the arguments.
+Variables in BOT are implicitly created with the default value of 0 the moment they are referenced.
 
 ```asm
 SET
