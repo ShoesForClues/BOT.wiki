@@ -42,4 +42,4 @@ SET
 ```
 Keep in mind you can only have comments on a valid block and not on empty lines.
 # Tutorials
-Now that you understand how BOT is structured, it's time to read the [tutorials]().
+Now that you understand how BOT is structured, it's time to read the [tutorial]().
