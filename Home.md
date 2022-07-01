@@ -17,6 +17,5 @@ node hello.js
 If you see ``Hello World!`` printed, congratulations! You have successfully compiled and ran a BOT program on your computer.
 
 Click [here](https://github.com/ShoesForClues/BOT/wiki/Command-Line-Options) to learn more about command line options.
-
-# Tutorials
+***
 Now that you have setup BOT it's time to read the [tutorial](https://github.com/ShoesForClues/BOT/wiki/Tutorial).
