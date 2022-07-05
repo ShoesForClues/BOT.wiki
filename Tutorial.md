@@ -3,7 +3,7 @@ In BOT code is represented as a data structure. It is essentially a homogeneous 
 ## Blocks
 Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
-In this example the variable "Foo" is being assigned the number 420.
+In this example the local variable "Foo" is being assigned the number 420.
 ```asm
 SET
 	VAR "Foo"
