@@ -1,5 +1,5 @@
 # Code Structure
-BOT code is represented as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
+The code is represented as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
 ## Blocks
 Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
@@ -101,7 +101,7 @@ There are 3 types of variables: ``GBL``, ``VAR`` and ``ARG``
 - ``VAR`` are local variables that can only be accessed within a function.
 - ``ARG`` are function arguments that are passed-by-reference from other variables.
 
-Variables in BOT are implicitly created with the default value of 0 the moment they are referenced.
+Variables are implicitly created with the default value of 0 the moment they are referenced.
 
 ```asm
 SET
