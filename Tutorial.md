@@ -1,5 +1,5 @@
 # Code Structure
-In BOT code is represented as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
+BOT code is represented as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
 ## Blocks
 Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
@@ -47,13 +47,13 @@ There are only 3 data types: ``NUM``, ``ARR`` and ``FUN``
 - ``ARR`` is an array type.
 - ``FUN`` is a function type.
 
-Although this may seem too little to work with, it is all you need to make working program!
+Although this may seem too little to work with it is all you need to make working program!
 
 Need booleans? Just use 1 and 0. Need strings? Use arrays.
 ## Numbers
 By default numbers are double precision. But this may vary depending on the language it compiles to.
 
-Depending on its usage, you can have multiple values on a single number block like so:
+Depending on its usage you can have multiple values on a single number block like so:
 ```asm
 ARR
 	NUM 1 2 3 4 ;Fills the array with 4 numbers
