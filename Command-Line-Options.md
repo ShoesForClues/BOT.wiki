@@ -14,3 +14,5 @@ This is ultimately the last option which compiles the sources imported to the ta
 ```
 -i source.bot -c out.*
 ```
+***
+NOTE: If you're using Bun make sure to add ``--`` before passing any other parameters!
