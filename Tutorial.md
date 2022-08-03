@@ -57,6 +57,8 @@ Depending on its usage you can have multiple values on a single number block lik
 ```asm
 ARR
 	NUM 1 2 3 4 ;Fills the array with 4 numbers
+
+ARR 1 2 3 4 ;Equivalent alternative
 ```
 ## Arrays
 Arrays are the most versatile data type. It can store mixed data types which also allows them to be used as structures.
