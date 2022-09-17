@@ -1,7 +1,7 @@
 # Code Structure
 The code is represented as a list data structure, similar to that of s-expressions found in Lisp. This makes it incredibly easy for computers to read.
 ## Blocks
-Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings and some blocks only allow specific values depending on their purpose.
+Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
 In this example the local variable "Foo" is being assigned the number 420.
 ```asm
