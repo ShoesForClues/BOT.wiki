@@ -21,6 +21,7 @@ SET
 ```
 Keep in mind you can only have comments on a valid block and not on empty lines.
 ## Block Types
+The following is a list of every block type:
 - ~~NULL~~ (Deprecated)
 - NUM
 - ARR
