@@ -89,14 +89,16 @@ SET
 	NUM 20 ;Replace 10 with 20
 ```
 ## Functions
-While functions are not first class they can be passed around as a value. And unlike other common languages, functions have no return values. While this may seem unorthodox it is because all arguments passed to a function are passed by reference. That means whatever value that is assigned to the argument is also assigned back to the variables it references.
+Just like number and arrays, functions are also assigned as a value.
 
-To call a function simply use the ``CALL`` block.
+To call a function use the ``CALL`` block.
 ```asm
 CALL
 	GBL "SYSTEM.PRINT"
 	ARR "Hello World!" ;This creates a temporary variable where the array is stored
 ```
+
+All blocks after ``GBL "SYSTEM.PRINT"`` are passed-by-reference arguments. This is also how functions are able to return values.
 # Variables
 There are 3 types of variables: ``GBL``, ``VAR`` and ``ARG``
 - ``GBL`` are global variables that can be accessed anywhere.
@@ -119,3 +121,12 @@ CALL
 	GBL "SYSTEM.PRINT"
 	VAR "Result" ;Should print 'Bar'
 ```
+
+NOTE: You cannot pass multiple arguments of the same variable. The following is invalid:
+```asm
+CALL
+	GBL "Foo"
+	VAR "Bar"
+	VAR "Bar"
+```
+This limitation is due to how passed-by-reference arguments are emulated in languages that do not support references.
