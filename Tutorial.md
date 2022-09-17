@@ -43,7 +43,7 @@ The following is a list of every block type:
 - INL
 - BODY
 # Data Types
-There are only 3 data types: ``NUM``, ``ARR`` and ``FUN``
+There are only 3 data types:
 - ``NUM`` is a number type.
 - ``ARR`` is an array type.
 - ``FUN`` is a function type.
@@ -101,7 +101,7 @@ CALL
 
 All blocks after ``GBL "SYSTEM.PRINT"`` are passed-by-reference arguments. This is also how functions are able to return values.
 # Variables
-There are 3 types of variables: ``GBL``, ``VAR`` and ``ARG``
+There are 3 types of variables:
 - ``GBL`` are global variables that can be accessed anywhere.
 - ``VAR`` are local variables that can only be accessed within a function.
 - ``ARG`` are function arguments that are passed-by-reference from other variables.
