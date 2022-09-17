@@ -1,5 +1,5 @@
 # Code Structure
-The code is represented as a data structure. It is essentially a homogeneous AST in plain text! This makes it incredibly easy for computers to read.
+The code is represented as a list data structure, similar to that of s-expressions found in Lisp. This makes it incredibly easy for computers to read.
 ## Blocks
 Every line defines a block and like Python you use indentations to nest them (strictly tabs, no spaces). Blocks can hold arbitrary values as either numbers or strings but some blocks only allow specific values depending on their purpose.
 
