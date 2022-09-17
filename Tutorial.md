@@ -44,9 +44,9 @@ The following is a list of every block type:
 - BODY
 # Data Types
 There are only 3 data types:
-- ``NUM`` is a number type.
-- ``ARR`` is an array type.
-- ``FUN`` is a function type.
+- ``NUM`` is a number.
+- ``ARR`` is an array.
+- ``FUN`` is a function.
 
 Although this may seem too little to work with it is all you need to make working program!
 
