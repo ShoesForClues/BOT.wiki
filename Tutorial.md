@@ -9,7 +9,7 @@ SET
 	VAR "Foo"
 	NUM 420
 ```
-The ``VAR`` block is tagged as "Foo" but as mentioned before you can also use numbers instead of strings.
+The ``VAR`` block is tagged as "Foo" but as mentioned you can also use numbers instead of strings.
 
 ``VAR "Foo"`` is the same as doing ``VAR 70 111 111`` where **70 111 111** are the ASCII values for "Foo".
 ## Annotation
