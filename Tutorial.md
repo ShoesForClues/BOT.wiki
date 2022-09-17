@@ -12,15 +12,7 @@ SET
 The ``VAR`` block is tagged as "Foo" but as mentioned you can also use numbers instead of strings.
 
 ``VAR "Foo"`` is the same as doing ``VAR 70 111 111`` where **70 111 111** are the ASCII values for "Foo".
-## Annotation
-You can annotate by adding comments at the end of a line.
-```asm
-SET
-	VAR "Bar" ;This is a comment
-	NUM 69
-```
-Keep in mind you can only have comments on a valid block and not on empty lines.
-## Block Types
+### Block Types
 The following is a list of every block type:
 - ~~NULL~~ (Deprecated)
 - NUM
@@ -42,6 +34,14 @@ The following is a list of every block type:
 - ARIT
 - INL
 - BODY
+## Annotation
+You can annotate by adding comments at the end of a line.
+```asm
+SET
+	VAR "Bar" ;This is a comment
+	NUM 69
+```
+Keep in mind you can only have comments on a valid block and not on empty lines.
 # Data Types
 There are only 3 data types:
 - ``NUM`` is a number.
