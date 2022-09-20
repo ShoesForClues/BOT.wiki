@@ -96,7 +96,7 @@ To call a function use the ``CALL`` block.
 ```asm
 CALL
 	GBL "SYSTEM.PRINT"
-	ARR "Hello World!" ;This creates a temporary variable where the array is stored
+	ARR "Hello World!" ;Pass array as first argument
 ```
 
 All blocks after ``GBL "SYSTEM.PRINT"`` are passed-by-reference arguments. This is also how functions are able to return values.
